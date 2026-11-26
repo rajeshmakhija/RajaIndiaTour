@@ -42,6 +42,8 @@ export async function generateMetadata({ params }: Props) {
 function relatedBlogs(dest: DestinationPage) {
   const keys = dest.blogKeywords.map((k) => k.toLowerCase());
   return blogPosts.filter((post) => {
+    // Posts that link here are related by definition; others match by keyword.
+    if (post.links?.some((link) => link.href === `/destinations/${dest.slug}`)) return true;
     const hay = `${post.title} ${post.excerpt} ${post.content.join(" ")}`.toLowerCase();
     return keys.some((k) => hay.includes(k));
   });

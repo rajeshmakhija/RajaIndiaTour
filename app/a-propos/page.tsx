@@ -21,14 +21,14 @@ export default function AboutPage() {
 
         <div className="prose prose-lg max-w-none text-muted leading-relaxed space-y-6">
           <p>
-            Je m&apos;appelle Rajesh, mais tout le monde m&apos;appelle Raja. Depuis {siteConfig.founder.experience},
-            je travaille comme guide français en Inde et dans les pays voisins. Je suis approuvé par le gouvernement
-            indien et le ministère du tourisme.
+            Je m&apos;appelle Rajesh, mais mes voyageurs m&apos;appellent Raja. Guide francophone agréé par le
+            ministère du Tourisme indien, j&apos;accompagne depuis {siteConfig.founder.experience} des voyageurs français
+            en Inde, au Népal et au Bhoutan.
           </p>
           <p>
-            J&apos;organise des voyages avec mon agence Raja India Tour pour les voyageurs français qui recherchent
-            des expériences authentiques, hors des sentiers battus. Sans intermédiaire, pour un prix réduit par rapport
-            aux tour-opérateurs classiques.
+            Avec mon agence Raja India Tour, je prépare des voyages privés et sur mesure pour ceux qui veulent
+            comprendre l&apos;Inde plutôt que la survoler. Vous traitez directement avec moi, sans tour-opérateur
+            intermédiaire : le voyage reste personnel et le prix reste juste.
           </p>
           <p>
             Venez découvrir l&apos;Inde qui vous fascinera : en liberté et à votre rythme, en compagnie d&apos;un guide

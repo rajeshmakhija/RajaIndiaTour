@@ -24,6 +24,8 @@ const MISSING_POST_REDIRECTS: Record<string, string> = {
   "comprendre-la-culture-indienne-guide-voyageur": "/guides/premier-voyage-inde",
   "voyage-rajasthan-et-benares-itineraire": "/circuits/tour-inde-du-nord-16-jours",
   "visa-inde-voyageurs-francais-mode-d-emploi": "/blog/visa-inde-voyageurs-francais",
+  "circuit-prive-en-inde-avec-chauffeur-comment-ca-marche": "/voyages/circuit-prive-inde-avec-chauffeur",
+  "organiser-circuit-prive-rajasthan": "/destinations/rajasthan",
 };
 
 export const revalidate = 86400;

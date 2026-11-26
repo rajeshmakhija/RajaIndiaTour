@@ -46,13 +46,13 @@ export function AboutUs() {
           <div className="border-t border-cream-dark pt-8 lg:border-l lg:border-t-0 lg:pl-16 lg:pt-0">
             <div className="space-y-5 text-base leading-7 text-muted md:text-lg md:leading-8">
               <p>
-                Je m&apos;appelle Rajesh (Raja). Depuis 25 ans, je travaille comme guide français en Inde et dans les pays voisins. Je suis approuvé par le gouvernement Indien et le ministère du tourisme.
+                Namaste, je suis Rajesh, que mes voyageurs appellent Raja. Guide francophone agréé par le ministère du Tourisme indien, j&apos;accompagne depuis 25 ans des Français en Inde, au Népal et au Bhoutan.
               </p>
               <p>
-                J’organise des voyages avec mon agence RAJA INDIA TOUR. Si vous recherchez des voyages authentiques, hors des sentiers battus, pour vous imprégner au mieux de la vie et des traditions indiennes, contactez-moi. Je vous propose des voyages sur mesure, adaptés à vos attentes et vos centres d’intérêts, sans intermédiaire pour un prix réduit.
+                Avec Raja India Tour, je construis chaque circuit à partir de vos envies : les régions qui vous attirent, le rythme qui vous convient, le confort que vous souhaitez. Vous échangez directement avec moi, sans tour-opérateur entre nous, ce qui garde le voyage personnel et le prix juste.
               </p>
               <p className="font-medium text-ink">
-                Je réside en Inde et je parle le français, profitez de mon expérience et de ma connaissance du pays. Au sein de petits groupes, accompagnés par un guide à l’écoute et proche de vous, venez vivre des séjours inoubliables au cœur de l’Inde traditionnelle. Je vous ferai découvrir villes, monuments, marchés, villages… et vous conduirai au contact de la population.
+                Je vis à Delhi et je connais chaque route de mon pays. En voyage privé, avec votre chauffeur et des guides francophones, je vous emmène au-delà des monuments : dans les marchés, les villages et les maisons, là où l&apos;Inde se raconte vraiment.
               </p>
             </div>
           </div>
