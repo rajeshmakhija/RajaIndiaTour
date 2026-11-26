@@ -15,6 +15,35 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "que-voir-a-jaipur",
+    title: "Que voir à Jaipur en 2 jours : l'itinéraire d'un guide local",
+    excerpt:
+      "Fort d'Amber, City Palace, Hawa Mahal, Jantar Mantar et bazars : quoi visiter à Jaipur en deux jours, dans quel ordre et à quelle heure.",
+    date: "26 novembre 2026",
+    category: "Destinations",
+    readTime: "8 min",
+    image: "/images/destinations/places/jaipur-amber.jpg",
+    content: [
+      "En deux jours à Jaipur, on voit l'essentiel : le premier jour, le fort d'Amber tôt le matin, puis le fort de Nahargarh au coucher du soleil ; le second, la vieille ville avec le City Palace, l'observatoire du Jantar Mantar, le Hawa Mahal et les bazars. La meilleure période va d'octobre à mars, et l'astuce est simple : visiter les forts à l'ouverture, avant la chaleur et la foule.",
+      "Jaipur, capitale du Rajasthan, a été fondée au XVIIIe siècle par le maharaja Jai Singh II, qui l'a dessinée selon un plan en damier, rare pour l'époque. La vieille ville, entourée de remparts, est surnommée la ville rose pour la couleur de ses façades. Elle est inscrite au patrimoine mondial de l'UNESCO.",
+      "Jour 1, le matin : le fort d'Amber. À une vingtaine de minutes du centre, cette forteresse-palais domine un lac et les collines. Arrivez dès l'ouverture : la lumière est belle, il fait frais et les groupes ne sont pas encore là. Ne manquez pas le Sheesh Mahal, le palais des miroirs, où des milliers de petits miroirs scintillent à la moindre lumière. Pour monter au fort, privilégiez la marche ou la jeep plutôt que la montée à dos d'éléphant.",
+      "Sur le chemin du retour, arrêtez-vous au bord du lac Man Sagar pour admirer le Jal Mahal, le palais qui semble flotter sur l'eau. Il ne se visite pas, mais la vue depuis la promenade vaut la pause.",
+      "Jour 1, la fin de journée : le fort de Nahargarh. Perché sur une crête au-dessus de la ville, il offre la plus belle vue sur Jaipur au coucher du soleil, quand les lumières de la ville rose s'allument une à une. Le fort voisin de Jaigarh, qui abrite un immense canon ancien, peut s'ajouter si vous avez le temps.",
+      "Jour 2, le matin : le City Palace et le Jantar Mantar. Le City Palace est encore en partie habité par la famille royale ; ses cours, ses portes peintes et ses musées de costumes et d'armes racontent la vie de cour. Juste à côté, le Jantar Mantar est un observatoire astronomique en plein air du XVIIIe siècle, classé à l'UNESCO, avec un cadran solaire géant d'une précision étonnante. Un guide est précieux ici pour comprendre ces instruments.",
+      "Jour 2, la suite : le Hawa Mahal. Sa célèbre façade aux centaines de petites fenêtres permettait aux dames de la cour d'observer la rue sans être vues. Venez le matin, quand le soleil éclaire la façade, puis montez à l'intérieur pour la vue sur la ville. En face, plusieurs cafés en terrasse offrent la meilleure perspective pour les photos.",
+      "Jour 2, l'après-midi : les bazars. Johari Bazar pour les bijoux et les pierres, Bapu Bazar pour les tissus imprimés et les mojaris, les chaussures brodées. Prenez le temps, comparez, et négociez avec le sourire. Le soir, l'Albert Hall Museum s'illumine et clôt joliment la journée.",
+      "Avec une demi-journée de plus, deux belles excursions sont possibles : les villages de Sanganer ou de Bagru pour voir l'impression traditionnelle sur tissu au tampon de bois, ou le puits à degrés de Chand Baori à Abhaneri, sur la route d'Agra, l'un des plus spectaculaires d'Inde.",
+      "Bon à savoir : un billet combiné permet de visiter plusieurs monuments de Jaipur sur deux jours ; vérifiez les sites inclus au guichet ou sur le site officiel. Jaipur se rejoint en environ cinq à six heures de route depuis Delhi, et fait partie du Triangle d'Or avec Delhi et Agra.",
+      "Raja intègre Jaipur à ses circuits privés au Rajasthan et dans le Triangle d'Or, avec un guide francophone pour les visites et un rythme qui évite la chaleur et la foule.",
+    ],
+    links: [
+      { href: "/destinations/rajasthan", label: "Circuit Rajasthan sur mesure" },
+      { href: "/blog/triangle-d-or-inde", label: "Triangle d'Or : Delhi, Agra, Jaipur" },
+      { href: "/circuits/tour-triangle-dor-5-jours", label: "Circuit Triangle d'Or — 5 jours" },
+      { href: "/blog/circuit-rajasthan", label: "Itinéraire au Rajasthan : 8, 12 ou 16 jours" },
+    ],
+  },
+  {
     slug: "voyage-ladakh-itineraire",
     title: "Voyage au Ladakh : itinéraire idéal de 10 à 14 jours",
     excerpt:
