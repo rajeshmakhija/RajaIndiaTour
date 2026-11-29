@@ -15,6 +15,34 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "que-voir-a-udaipur",
+    title: "Que voir à Udaipur : la ville des lacs en 2 ou 3 jours",
+    excerpt:
+      "City Palace, lac Pichola, Jagdish, Monsoon Palace et excursions à Ranakpur ou Kumbhalgarh : le guide pratique d'Udaipur, la plus romantique des villes du Rajasthan.",
+    date: "29 novembre 2026",
+    category: "Destinations",
+    readTime: "8 min",
+    image: "/images/destinations/places/udaipur-city-palace.jpg",
+    content: [
+      "À Udaipur, il faut voir le City Palace, faire une promenade en barque sur le lac Pichola au coucher du soleil, visiter le temple de Jagdish et la Bagore ki Haveli, puis monter au Monsoon Palace pour la vue sur les lacs. Comptez deux jours pour la ville et un troisième pour une excursion au temple de Ranakpur ou au fort de Kumbhalgarh. La meilleure période va d'octobre à mars.",
+      "Udaipur a été fondée au XVIe siècle par le maharana Udai Singh II, qui fit de cette vallée entourée de collines la nouvelle capitale du royaume du Mewar. Ses lacs artificiels, ses palais blancs et ses ruelles qui descendent vers l'eau lui ont valu le surnom de « ville des lacs ».",
+      "Le City Palace est le cœur de la visite. Construit et agrandi par plusieurs générations de souverains, c'est l'un des plus grands ensembles palatiaux du Rajasthan : cours intérieures, mosaïques de paons, salles de miroirs et balcons ouverts sur le lac Pichola. Venez à l'ouverture pour profiter des cours avant l'affluence ; un guide aide à suivre l'histoire de la dynastie.",
+      "Le lac Pichola se découvre en bateau. La promenade passe devant les ghats, longe le palais du lac, aujourd'hui un hôtel réservé à ses clients, et fait halte sur l'île de Jag Mandir, un autre palais posé sur l'eau. En fin de journée, la lumière dorée sur les façades blanches est le grand moment d'Udaipur.",
+      "Dans la vieille ville, le temple de Jagdish, dédié à Vishnou, se repère à son grand escalier et à ses sculptures fines. Il est fréquenté du matin au soir par les fidèles. Plus bas, vers le Gangaur Ghat, la Bagore ki Haveli, ancienne demeure d'un ministre, abrite un musée et accueille le soir un spectacle de danses et de musiques du Rajasthan.",
+      "Au nord de la ville, les jardins de Saheliyon ki Bari, avec leurs fontaines et leurs bassins de marbre, offrent une pause au calme. Juste à côté, le lac Fateh Sagar est apprécié des habitants pour les promenades en fin de journée.",
+      "Pour le coucher du soleil, montez au Monsoon Palace, le palais de Sajjangarh, perché sur une colline à l'ouest de la ville : la vue embrasse les lacs, la ville et les collines des Aravalli. Pour une vue plus urbaine, les terrasses autour du ghat d'Ambrai font face au City Palace illuminé.",
+      "Avec un jour de plus, deux excursions sont incontournables. Le temple jaïn de Ranakpur, à environ deux heures de route, est une merveille de marbre aux centaines de colonnes sculptées, toutes différentes. Le fort de Kumbhalgarh, classé à l'UNESCO parmi les forts de colline du Rajasthan, est entouré d'une muraille qui serpente sur des dizaines de kilomètres. Les deux se combinent souvent sur la route de Jodhpur. Chittorgarh, autre fort classé, peut aussi se visiter dans la journée.",
+      "Udaipur est une étape idéale pour un voyage de noces ou pour souffler au milieu d'un circuit au Rajasthan : prévoyez deux nuits au minimum et choisissez un hébergement avec vue sur le lac, de la haveli de charme au palais transformé en hôtel. Pendant la mousson, de juillet à septembre, les lacs se remplissent et les collines verdissent : une saison méconnue mais très belle.",
+      "Udaipur fait partie de nos circuits au Rajasthan, entre Jodhpur et Jaipur. Raja organise la visite en privé, avec un guide francophone et des horaires choisis pour éviter la foule et la chaleur.",
+    ],
+    links: [
+      { href: "/destinations/rajasthan", label: "Circuit Rajasthan sur mesure" },
+      { href: "/voyages/voyage-de-noces-inde", label: "Voyage de noces en Inde" },
+      { href: "/circuits/rajasthan-classique-12-jours", label: "Rajasthan classique — 12 jours" },
+      { href: "/blog/que-voir-a-jaipur", label: "Que voir à Jaipur en 2 jours" },
+    ],
+  },
+  {
     slug: "que-voir-a-jaipur",
     title: "Que voir à Jaipur en 2 jours : l'itinéraire d'un guide local",
     excerpt:

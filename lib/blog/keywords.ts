@@ -3,6 +3,19 @@ import { destinationPages } from "@/lib/data/destinations";
 import { TOPIC_IDEAS, slugify } from "@/lib/blog/prompt";
 import { chooseKeywordWithGemini, proposeKeywordWithGemini } from "@/lib/blog/providers/gemini";
 import type { GeneratedPost } from "@/lib/blog/types";
+import { landings } from "@/lib/data/landings";
+
+/**
+ * Topics deliberately deleted (duplicates of stronger pages). Deleting a post
+ * frees its topic, so they must stay blocked here or the cron regenerates them.
+ */
+const RETIRED_TOPICS = [
+  "Comment organiser un circuit privé au Rajasthan ?",
+  "Circuit privé en Inde avec chauffeur : comment ça marche ?",
+  "Préparer son premier voyage en Inde : conseils et itinéraires",
+  "Réussir son premier voyage en Inde : conseils de guide",
+  "Visa Inde pour les voyageurs français : le mode d'emploi complet",
+];
 
 const queries = [
   ...TOPIC_IDEAS,
@@ -17,7 +30,6 @@ const queries = [
     return [
       `Voyage ${place} : quand partir ?`,
       `Que voir ${place} lors d'un premier voyage ?`,
-      `Comment organiser un circuit privé ${place} ?`,
       `Combien de jours prévoir ${place} ?`,
       `Voyager en famille ${place} : itinéraire et conseils`,
     ];
@@ -42,6 +54,9 @@ export async function chooseBlogKeyword(posts: GeneratedPost[]): Promise<string>
   const existing = [
     ...blogPosts.map((post) => post.title),
     ...posts.flatMap((post) => [post.topic, post.title]),
+    ...RETIRED_TOPICS,
+    // Trip-type pages already own these searches.
+    ...landings.map((landing) => landing.title),
   ];
   const available = [...new Set(queries)].filter(
     (candidate) => !existing.some((used) => tooSimilar(candidate, used)),
