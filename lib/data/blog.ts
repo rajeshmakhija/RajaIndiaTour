@@ -15,6 +15,33 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "rajasthan-en-janvier",
+    title: "Rajasthan en janvier : météo, fêtes et itinéraire conseillé",
+    excerpt:
+      "Journées douces, nuits fraîches, brouillard du matin, fête des cerfs-volants et festival du chameau : tout savoir pour un voyage au Rajasthan en janvier.",
+    date: "3 décembre 2026",
+    category: "Conseils voyage",
+    readTime: "8 min",
+    image: "/images/destinations/places/pushkar.jpg",
+    content: [
+      "Janvier est l'un des meilleurs mois pour visiter le Rajasthan : les journées sont ensoleillées et douces, autour de 20 à 25 °C l'après-midi, idéales pour les forts et les palais. Deux choses à prévoir : des nuits fraîches, surtout dans le désert, et un brouillard matinal possible autour de Delhi et d'Agra. Après les fêtes de fin d'année, la première quinzaine passée, les sites sont aussi un peu plus calmes.",
+      "Côté météo, c'est le cœur de l'hiver indien. À Jaipur, Jodhpur ou Udaipur, il fait bon en journée, mais la température chute dès le coucher du soleil. Dans le désert du Thar, autour de Jaisalmer et de Bikaner, les nuits peuvent descendre à quelques degrés seulement : une nuit en camp dans les dunes reste magique, à condition de prévoir des vêtements chauds.",
+      "Le brouillard est la particularité de janvier dans le nord de l'Inde. Autour de Delhi, d'Agra et dans la plaine du Gange, il est fréquent le matin et peut retarder les trains et les vols. Au Taj Mahal, le lever du soleil est parfois voilé : prévoyez une deuxième chance en fin d'après-midi. Dans un circuit, mieux vaut garder un peu de marge le jour d'un vol ou d'un train matinal.",
+      "Janvier est riche en fêtes. Le 14 janvier, pour Makar Sankranti, le ciel de Jaipur se remplit de cerfs-volants : toute la ville monte sur les toits, une journée très joyeuse. Le festival du chameau de Bikaner, en janvier, réunit courses, parades et concours de chameaux décorés. Le Festival de littérature de Jaipur se tient aussi à la fin du mois. Les dates exactes varient chaque année : vérifiez-les avant de fixer votre itinéraire.",
+      "Le 26 janvier, l'Inde célèbre la fête de la République avec un grand défilé à Delhi. C'est un spectacle impressionnant, mais les jours qui l'entourent, la circulation et l'accès à certains sites de la capitale peuvent être restreints : si votre voyage commence ou se termine à Delhi à cette période, prévoyez du temps.",
+      "Quel itinéraire en janvier ? Tout le Rajasthan est agréable. La grande boucle de 12 jours fonctionne parfaitement : Delhi, les havelis peintes du Shekhawati, Bikaner, Jaisalmer et le désert, Jodhpur, Ranakpur, Udaipur, Pushkar, Jaipur, puis Agra et le Taj Mahal. Pour un voyage plus court, le Triangle d'Or prolongé par Udaipur ou Jodhpur offre un bel aperçu en 8 jours.",
+      "Que mettre dans sa valise ? Des vêtements légers pour la journée, mais surtout des couches : une polaire ou un pull chaud, une veste pour le soir, un bonnet pour le désert. Ajoutez un grand foulard, utile pour les temples, le soleil et la fraîcheur du matin, de bonnes chaussures de marche et une crème solaire : le soleil reste fort, même en hiver.",
+      "Faut-il réserver tôt ? Oui. Janvier fait partie de la haute saison : les hôtels de charme, les havelis et les guides francophones se réservent plusieurs semaines, voire plusieurs mois à l'avance, en particulier pour la période de Noël et du Nouvel An et pour les dates des grands festivals.",
+      "Raja organise des circuits privés au Rajasthan tout l'hiver, avec chauffeur et guides francophones. Il ajuste l'itinéraire aux fêtes de janvier et prévoit des horaires adaptés au brouillard et au froid du matin.",
+    ],
+    links: [
+      { href: "/destinations/rajasthan", label: "Circuit Rajasthan sur mesure" },
+      { href: "/circuits/rajasthan-classique-12-jours", label: "Rajasthan classique — 12 jours" },
+      { href: "/blog/quand-partir-en-inde", label: "Quand partir en Inde ? Mois par mois" },
+      { href: "/blog/que-voir-a-jaipur", label: "Que voir à Jaipur en 2 jours" },
+    ],
+  },
+  {
     slug: "que-voir-a-udaipur",
     title: "Que voir à Udaipur : la ville des lacs en 2 ou 3 jours",
     excerpt:
