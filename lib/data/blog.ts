@@ -15,6 +15,33 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "jaisalmer-desert-du-thar",
+    title: "Jaisalmer et le désert du Thar : que voir, que faire ?",
+    excerpt:
+      "Le fort doré, les havelis sculptées, le lac Gadisar et une nuit dans les dunes : le guide pratique de Jaisalmer, avec la meilleure saison et nos conseils pour le désert.",
+    date: "4 décembre 2026",
+    category: "Destinations",
+    readTime: "8 min",
+    image: "/images/hotels/camping-sand-dunes.jpg",
+    content: [
+      "À Jaisalmer, il faut voir le fort doré, l'un des rares forts encore habités d'Inde, les havelis de marchands aux façades sculptées, le lac Gadisar au lever du soleil et les cénotaphes de Bada Bagh au coucher, puis passer une nuit dans le désert du Thar. Prévoyez deux nuits sur place, idéalement d'octobre à mars : en été, la chaleur dépasse souvent 45 °C.",
+      "Jaisalmer est née au XIIe siècle sur l'une des routes caravanières qui reliaient l'Inde à la Perse et à l'Asie centrale. Les marchands y ont bâti des fortunes, et la ville entière, construite en grès jaune, prend une couleur de miel au soleil couchant, d'où son surnom de « ville dorée ».",
+      "Le fort de Jaisalmer, le Sonar Qila, domine la ville du haut de sa colline. Classé à l'UNESCO parmi les forts de colline du Rajasthan, il abrite encore des habitants, des boutiques et des temples dans ses ruelles. Ne manquez pas le palais royal et les temples jaïns, aux sculptures d'une grande finesse. Un conseil de guide : dormez plutôt en dehors du fort, dont les vieilles fondations souffrent de la pression du tourisme.",
+      "Dans la ville basse, les havelis sont le grand trésor de Jaisalmer. La Patwon ki Haveli, un ensemble de cinq demeures construites par une famille de marchands, est la plus célèbre ; la Salim Singh ki Haveli et la Nathmal ki Haveli, avec leurs balcons ajourés comme de la dentelle de pierre, méritent aussi le détour.",
+      "Au lever du soleil, le lac Gadisar, ancien réservoir d'eau de la ville, se couvre d'une lumière douce, avec ses temples et ses pavillons qui se reflètent dans l'eau. En fin de journée, les cénotaphes royaux de Bada Bagh, alignés sur une colline, offrent un des plus beaux couchers de soleil du Rajasthan.",
+      "Une nuit dans le désert du Thar est le moment fort du séjour. On rejoint les dunes en fin d'après-midi, souvent à dos de chameau pour la dernière partie, on assiste au coucher du soleil sur le sable, puis on dîne au son des musiciens traditionnels avant de dormir sous un ciel très étoilé. Les dunes de Sam sont les plus connues, mais aussi les plus fréquentées : un bon organisateur choisit des camps plus isolés, autour de Khuri ou dans les dunes moins visitées.",
+      "Sur la route des dunes, le village abandonné de Kuldhara intrigue les voyageurs : ses maisons de pierre vides depuis des siècles nourrissent de nombreuses légendes locales. Une halte d'une heure suffit.",
+      "En hiver, de décembre à février, les journées sont agréables mais les nuits dans le désert sont froides : prévoyez une polaire, un bonnet et une veste chaude, même si les camps fournissent des couvertures. En février, le Festival du désert anime Jaisalmer avec courses de chameaux, musique et costumes traditionnels ; ses dates suivent le calendrier lunaire.",
+      "Jaisalmer se rejoint en environ cinq heures de route depuis Jodhpur ou en cinq heures et demie depuis Bikaner. Elle fait partie de la grande boucle du Rajasthan. Raja l'intègre à ses circuits privés, avec un guide francophone pour le fort et les havelis, et une nuit dans un camp choisi pour son calme.",
+    ],
+    links: [
+      { href: "/destinations/rajasthan", label: "Circuit Rajasthan sur mesure" },
+      { href: "/circuits/rajasthan-classique-12-jours", label: "Rajasthan classique — 12 jours" },
+      { href: "/blog/rajasthan-en-janvier", label: "Rajasthan en janvier" },
+      { href: "/blog/que-voir-a-udaipur", label: "Que voir à Udaipur" },
+    ],
+  },
+  {
     slug: "rajasthan-en-janvier",
     title: "Rajasthan en janvier : météo, fêtes et itinéraire conseillé",
     excerpt:
