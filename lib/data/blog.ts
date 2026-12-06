@@ -15,6 +15,33 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "que-voir-a-cochin-kochi",
+    title: "Que voir à Cochin (Kochi) : le guide de Fort Kochi et Mattancherry",
+    excerpt:
+      "Filets de pêche chinois, église Saint-François, palais hollandais, synagogue Paradesi et kathakali : que voir à Cochin en deux jours, au départ ou à la fin d'un voyage au Kerala.",
+    date: "6 décembre 2026",
+    category: "Destinations",
+    readTime: "8 min",
+    image: "/images/destinations/places/kochi.jpg",
+    content: [
+      "À Cochin, l'essentiel se trouve dans deux quartiers voisins, Fort Kochi et Mattancherry : les filets de pêche chinois au coucher du soleil, l'église Saint-François, le palais de Mattancherry et ses peintures murales, la synagogue Paradesi et le vieux quartier des épices, puis un spectacle de kathakali le soir. Deux jours suffisent, idéalement de novembre à février, avant ou après les backwaters et Munnar.",
+      "Cochin, ou Kochi, est depuis des siècles l'un des grands ports de la côte de Malabar. Marchands arabes, chinois, juifs, portugais, hollandais et britanniques s'y sont succédé pour le commerce du poivre et des épices. Cette histoire se lit encore dans les rues : églises, synagogue, mosquées, temples et entrepôts se côtoient sur quelques kilomètres.",
+      "Les filets de pêche chinois sont le symbole de Fort Kochi. Ces grandes structures de bois et de cordes, attribuées aux marchands chinois venus il y a plusieurs siècles, sont encore manœuvrées à la main par des équipes de pêcheurs. Venez en fin de journée : le coucher du soleil derrière les filets est l'image la plus célèbre de Cochin.",
+      "À quelques pas, l'église Saint-François est considérée comme l'une des plus anciennes églises européennes de l'Inde. L'explorateur Vasco de Gama y fut d'abord enterré, avant que ses restes ne soient ramenés au Portugal. La basilique Santa Cruz, plus colorée, et les maisons coloniales des rues voisines complètent une promenade à pied ou à vélo.",
+      "À Mattancherry, le palais du même nom, souvent appelé palais hollandais, renferme de remarquables peintures murales qui illustrent les grandes épopées indiennes, comme le Ramayana. Les salles consacrées aux souverains de Cochin, avec leurs costumes et leurs palanquins, racontent l'histoire de la ville.",
+      "Juste à côté, le quartier juif s'organise autour de la synagogue Paradesi, l'une des plus anciennes synagogues encore en activité du Commonwealth, avec ses carreaux de porcelaine peints à la main et ses lustres. Elle est fermée certains jours de la semaine et pendant les fêtes juives : vérifiez avant votre visite. Les rues alentour regorgent d'antiquaires et de vieux entrepôts où l'on sent encore le poivre, le gingembre et la cardamome.",
+      "Le soir, un spectacle de kathakali est incontournable. Cet art dramatique du Kerala raconte les épopées hindoues par la danse et le mime, avec des maquillages et des costumes spectaculaires. Arrivez en avance : la séance de maquillage, qui dure plus d'une heure, fait partie du spectacle. Certains centres culturels proposent aussi des démonstrations de kalaripayattu, l'art martial traditionnel du Kerala.",
+      "Pour circuler, les ferries publics relient les îles et le continent pour quelques roupies et offrent une jolie vue sur le port. Les années de Biennale, Fort Kochi accueille aussi une grande exposition d'art contemporain dans ses entrepôts restaurés, généralement pendant l'hiver.",
+      "Cochin possède un aéroport international, ce qui en fait une porte d'entrée ou de sortie idéale pour le Kerala : les backwaters d'Alleppey sont à environ une heure et demie de route, Munnar à quatre ou cinq heures. Raja l'intègre à ses circuits en Inde du Sud, avec un guide francophone pour Fort Kochi et Mattancherry.",
+    ],
+    links: [
+      { href: "/destinations/kerala", label: "Voyage au Kerala sur mesure" },
+      { href: "/blog/backwaters-kerala-houseboat", label: "Backwaters du Kerala : houseboat" },
+      { href: "/destinations/sud", label: "Circuit Inde du Sud sur mesure" },
+      { href: "/circuits/tour-inde-du-sud-14-jours", label: "Circuit Inde du Sud — 14 jours" },
+    ],
+  },
+  {
     slug: "jaisalmer-desert-du-thar",
     title: "Jaisalmer et le désert du Thar : que voir, que faire ?",
     excerpt:
