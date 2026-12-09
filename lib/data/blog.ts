@@ -15,6 +15,34 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "que-voir-a-jodhpur",
+    title: "Que voir à Jodhpur, la ville bleue : Mehrangarh, bazars et environs",
+    excerpt:
+      "Le fort de Mehrangarh, le Jaswant Thada, la vieille ville bleue, le marché de la tour de l'Horloge et les villages bishnoïs : que voir à Jodhpur en un ou deux jours.",
+    date: "9 décembre 2026",
+    category: "Destinations",
+    readTime: "8 min",
+    image: "/images/destinations/place-jodhpur.jpg",
+    content: [
+      "À Jodhpur, l'incontournable est le fort de Mehrangarh, l'un des plus impressionnants d'Inde, suivi du mémorial de marbre du Jaswant Thada, d'une promenade dans les ruelles bleues de la vieille ville et du marché autour de la tour de l'Horloge. Comptez une journée pleine pour la ville et une demi-journée de plus pour les villages bishnoïs ou les jardins de Mandore. La meilleure période va d'octobre à mars.",
+      "Jodhpur a été fondée au XVe siècle par Rao Jodha, chef du clan rajpoute des Rathore, qui fit bâtir son fort sur un éperon rocheux dominant la plaine. La ville est la porte du désert du Thar et l'ancienne capitale du royaume du Marwar.",
+      "Le fort de Mehrangarh se dresse plus de cent mètres au-dessus de la ville, derrière des murailles colossales. À l'intérieur, les palais se succèdent : le Moti Mahal, le palais des perles, le Phool Mahal aux plafonds dorés, le Sheesh Mahal aux miroirs. Le musée présente l'une des plus belles collections du Rajasthan : palanquins, howdahs d'éléphants, armes et peintures miniatures. Arrivez à l'ouverture, et terminez par les remparts, d'où la vue sur la ville bleue est spectaculaire.",
+      "Juste en contrebas, le Jaswant Thada est un mémorial de marbre blanc élevé à la fin du XIXe siècle en l'honneur d'un maharaja. Son marbre est si fin qu'il laisse passer la lumière du soleil, et ses jardins offrent une vue calme sur le fort. À côté, le parc rocheux de Rao Jodha propose de jolies promenades parmi la végétation du désert.",
+      "La vieille ville, au pied du fort, est le cœur de la « ville bleue ». Dans les ruelles étroites, des centaines de maisons sont peintes en indigo ; les habitants avancent plusieurs explications, de la tradition des brahmanes à la fraîcheur ou à la protection contre les insectes. La meilleure façon de la découvrir est à pied, avec un guide, en descendant du fort vers les places et les petits temples de quartier.",
+      "Autour de la tour de l'Horloge, le marché de Sardar est animé du matin au soir : épices, tissus teints en bandhani, mojaris, les chaussures en cuir brodées, et bracelets. C'est aussi le meilleur endroit pour goûter les spécialités de Jodhpur : le mirchi vada, un gros piment farci et frit, et le célèbre lassi épais de la ville.",
+      "Non loin, le puits à degrés de Toorji ka Jhalra, restauré, est l'un des plus élégants de la ville. Plus à l'écart, le palais d'Umaid Bhawan, construit dans la première moitié du XXe siècle, est à la fois résidence de la famille royale, hôtel de luxe et petit musée.",
+      "Pour une demi-journée de plus, deux sorties valent le détour. Les jardins de Mandore, l'ancienne capitale du Marwar, abritent des cénotaphes royaux et des temples dans un parc paisible. Les villages bishnoïs, au sud de la ville, font découvrir une communauté réputée pour sa protection de la nature et des animaux sauvages, ainsi que ses potiers et ses tisserands.",
+      "En octobre, le Festival international de folk du Rajasthan réunit des musiciens de toute la région dans le cadre exceptionnel du fort ; ses dates suivent le calendrier lunaire. En hiver, les matinées sont fraîches mais les journées très agréables pour marcher dans la vieille ville.",
+      "Jodhpur se trouve au cœur de la grande boucle du Rajasthan : environ cinq heures de route depuis Jaisalmer, et une belle journée vers Udaipur en passant par le temple jaïn de Ranakpur. Raja l'intègre à ses circuits privés, avec un guide francophone pour le fort et la vieille ville.",
+    ],
+    links: [
+      { href: "/destinations/rajasthan", label: "Circuit Rajasthan sur mesure" },
+      { href: "/blog/jaisalmer-desert-du-thar", label: "Jaisalmer et le désert du Thar" },
+      { href: "/blog/que-voir-a-udaipur", label: "Que voir à Udaipur" },
+      { href: "/circuits/rajasthan-classique-12-jours", label: "Rajasthan classique — 12 jours" },
+    ],
+  },
+  {
     slug: "que-voir-a-cochin-kochi",
     title: "Que voir à Cochin (Kochi) : le guide de Fort Kochi et Mattancherry",
     excerpt:
