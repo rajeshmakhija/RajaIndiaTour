@@ -15,6 +15,33 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "khajuraho-temples-visite",
+    title: "Khajuraho : comment visiter les temples, au-delà des sculptures célèbres",
+    excerpt:
+      "Groupes de temples, horaires, durée, spectacle du soir et environs (Orchha, Panna) : le guide pratique de Khajuraho, joyau du Madhya Pradesh classé à l'UNESCO.",
+    date: "17 décembre 2026",
+    category: "Destinations",
+    readTime: "8 min",
+    image: "/images/destinations/places/khajuraho.jpg",
+    content: [
+      "Pour visiter Khajuraho, comptez une journée et demie : le groupe Ouest, le plus spectaculaire, tôt le matin, les temples jaïns du groupe Est l'après-midi, puis le groupe Sud au coucher du soleil. Les temples, classés à l'UNESCO, sont célèbres pour quelques sculptures érotiques, mais l'essentiel des décors raconte la vie des dieux, des musiciens et de la cour. La meilleure période va d'octobre à mars.",
+      "Les temples de Khajuraho ont été construits il y a environ mille ans par la dynastie Chandela. On en comptait plusieurs dizaines ; une vingtaine subsistent aujourd'hui, dispersés autour d'un petit village du Madhya Pradesh, loin des grandes villes. Leur isolement les a longtemps protégés.",
+      "Le groupe Ouest réunit les temples les plus grands et les mieux conservés, dans un parc paisible. Le temple de Kandariya Mahadeva, le plus haut, dédié à Shiva, impressionne par sa tour qui évoque les sommets de l'Himalaya et par ses centaines de statues. Les temples de Lakshmana et de Vishvanatha sont tout aussi richement sculptés. Juste à côté, le temple de Matangeshwar est encore un lieu de culte actif.",
+      "Les sculptures érotiques ont fait la réputation de Khajuraho, mais elles ne représentent qu'une petite partie des décors. On y voit surtout des divinités, des danseuses célestes, des musiciens, des scènes de guerre et de chasse, des artisans au travail. Un guide aide à lire ces frises, qui étaient pour leurs bâtisseurs une représentation complète du monde.",
+      "Le groupe Est, à quelques minutes, rassemble des temples hindous et surtout des temples jaïns, dont celui de Parshvanath, aux sculptures d'une grande finesse. Ils sont souvent plus calmes, et leurs détails se découvrent mieux en prenant son temps.",
+      "Le groupe Sud, un peu plus éloigné, compte notamment le temple de Chaturbhuj, beau au coucher du soleil. Le soir, un spectacle son et lumière retrace l'histoire des Chandela dans le groupe Ouest. En février, le Festival de danse de Khajuraho accueille les grandes danses classiques de l'Inde devant les temples illuminés ; vérifiez ses dates avant de partir.",
+      "Les environs méritent une demi-journée. Le parc national de Panna, à moins d'une heure de route, abrite des tigres et se visite en safari en jeep d'octobre à juin. Les chutes de Raneh, dans un petit canyon de roches colorées, sont une jolie excursion après la saison des pluies.",
+      "Comment y aller ? Khajuraho possède un petit aéroport, desservi selon les saisons depuis Delhi et Varanasi. Par la route, on rejoint Khajuraho depuis Orchha, une étape de charme à quelques heures, ou depuis Agra via le train jusqu'à Jhansi. C'est l'étape idéale entre le Rajasthan et Varanasi.",
+      "Khajuraho fait partie de notre circuit de 16 jours en Inde du Nord, entre Orchha et Varanasi. Raja l'organise avec un guide francophone pour les temples et peut ajouter un safari à Panna ou un passage par les autres trésors du Madhya Pradesh.",
+    ],
+    links: [
+      { href: "/destinations/madhya-pradesh", label: "Voyage Madhya Pradesh sur mesure" },
+      { href: "/circuits/tour-inde-du-nord-16-jours", label: "Circuit Inde du Nord — 16 jours" },
+      { href: "/blog/varanasi-ghats-guide", label: "Varanasi : vivre les ghats du Gange" },
+      { href: "/blog/safari-tigre-inde", label: "Safari tigre en Inde" },
+    ],
+  },
+  {
     slug: "que-voir-a-jodhpur",
     title: "Que voir à Jodhpur, la ville bleue : Mehrangarh, bazars et environs",
     excerpt:

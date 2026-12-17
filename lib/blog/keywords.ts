@@ -15,6 +15,10 @@ const RETIRED_TOPICS = [
   "Préparer son premier voyage en Inde : conseils et itinéraires",
   "Réussir son premier voyage en Inde : conseils de guide",
   "Visa Inde pour les voyageurs français : le mode d'emploi complet",
+  // Family travel is owned by /voyages/inde-en-famille and the static family post.
+  "Voyager en Inde avec des enfants : ce qu'il faut savoir",
+  "Voyager en famille au Rajasthan : itinéraire et conseils",
+  "Le Kerala en famille : rythme, étapes et conseils",
 ];
 
 const queries = [
@@ -31,7 +35,6 @@ const queries = [
       `Voyage ${place} : quand partir ?`,
       `Que voir ${place} lors d'un premier voyage ?`,
       `Combien de jours prévoir ${place} ?`,
-      `Voyager en famille ${place} : itinéraire et conseils`,
     ];
   }),
 ];

@@ -55,13 +55,11 @@ export const CATEGORIES = [
 
 /** Suggestions shown in the admin UI when no topic is supplied. */
 export const TOPIC_IDEAS = [
-  "Voyager en Inde avec des enfants : ce qu'il faut savoir",
   "Que manger en Inde du Nord sans tomber malade",
   "Comment s'habiller pour visiter temples et mosquées en Inde",
   "Train ou voiture avec chauffeur : comment se déplacer en Inde",
   "Le Rajasthan hors des sentiers battus : cinq étapes méconnues",
   "Assister à un festival indien : Holi, Diwali, Pushkar",
-  "Le Kerala en famille : rythme, étapes et conseils",
   "Préparer sa valise pour un voyage au Ladakh",
   // City/site guides: real search demand, not yet covered by the static posts.
   "Que voir à Jaipur en 2 jours",
