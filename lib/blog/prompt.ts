@@ -73,7 +73,6 @@ export const TOPIC_IDEAS = [
   "Pondichéry : que voir dans l'ancien comptoir français",
   "Khajuraho : visiter les temples",
   "Amritsar et le Temple d'Or : guide de visite",
-  "Que faire à Goa en dehors des plages",
   "Voyage en Inde pour seniors : rythme, confort et conseils",
 ];
 

@@ -15,6 +15,34 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "que-faire-a-goa",
+    title: "Que faire à Goa : plages, Old Goa et villages portugais",
+    excerpt:
+      "Plages du nord ou du sud, églises de Old Goa, quartier latin de Panjim, maisons portugaises et cuisine goanaise : que faire à Goa en 3 à 5 jours, et quand y aller.",
+    date: "19 décembre 2026",
+    category: "Destinations",
+    readTime: "8 min",
+    image: "/images/destinations/places/goa-beach.jpg",
+    content: [
+      "À Goa, on combine plages et patrimoine : les églises de Old Goa classées à l'UNESCO, le quartier latin de Fontainhas à Panjim, les grandes maisons portugaises du sud, une plantation d'épices, et quelques jours de plage, animée au nord, plus calme au sud. Comptez trois à cinq jours, idéalement de novembre à mars, souvent pour terminer un circuit en Inde du Sud.",
+      "Goa a été une colonie portugaise pendant plus de quatre siècles, jusqu'en 1961. Ce passé se lit partout : églises blanches, maisons aux façades colorées, azulejos, cuisine et fêtes. C'est le plus petit État de l'Inde, et l'un des plus singuliers.",
+      "Old Goa, l'ancienne capitale, est l'étape culturelle incontournable. Ses églises et couvents sont classés à l'UNESCO, dont la basilique du Bom Jesus, qui abrite le tombeau de saint François Xavier, et la cathédrale Sé, l'une des plus grandes églises d'Asie. Visitez le matin, avant la chaleur.",
+      "À Panjim, la capitale actuelle, le quartier de Fontainhas se découvre à pied : ruelles étroites, maisons jaunes, bleues ou ocre aux balcons de bois, petites chapelles et cafés. C'est le quartier le plus photogénique de Goa.",
+      "Dans le sud, autour de Chandor et de Loutolim, de grandes demeures portugaises, parfois encore habitées par les familles qui les ont bâties, ouvrent leurs salons, leurs meubles anciens et leurs collections. Une visite qui raconte la Goa des grandes familles catholiques.",
+      "Côté plages, le nord et le sud sont deux mondes. Le nord, autour de Calangute, Baga, Anjuna ou Vagator, est animé, avec ses cabanes de plage, ses marchés et sa vie nocturne. Le sud, de Benaulim à Agonda et Palolem, offre des plages plus larges et plus calmes, idéales pour se reposer après un circuit.",
+      "À l'intérieur des terres, les plantations d'épices autour de Ponda se visitent avec un guide, souvent avec un déjeuner goanais servi sur place. Après la mousson, les chutes de Dudhsagar, à la frontière du Karnataka, sont spectaculaires ; leur accès dépend de la saison.",
+      "La cuisine de Goa mêle influences indiennes et portugaises : curry de poisson au lait de coco avec du riz, xacuti épicé, vindaloo, et en dessert la bebinca, un gâteau à étages. Les petites tavernes locales sont souvent les meilleures adresses.",
+      "Quand partir ? De novembre à mars, la mer est calme et le ciel dégagé. Entre Noël et le Nouvel An, Goa est très fréquentée et les prix montent : réservez tôt. Le carnaval, en février, anime les rues. De juin à septembre, la mousson ferme la plupart des cabanes de plage, mais les paysages deviennent très verts.",
+      "Goa possède deux aéroports, ce qui en fait une fin de voyage facile, avec des vols vers les grandes villes indiennes. Raja l'intègre en fin de circuit, après le Kerala ou après Hampi et le Karnataka, comme dans notre circuit de 20 jours du Tamil Nadu à Goa.",
+    ],
+    links: [
+      { href: "/destinations/goa", label: "Voyage à Goa" },
+      { href: "/circuits/tour-inde-du-sud-goa-20-jours", label: "Du Tamil Nadu à Goa — 20 jours" },
+      { href: "/blog/hampi-visite-guide", label: "Hampi : visiter les ruines de Vijayanagar" },
+      { href: "/destinations/sud", label: "Circuit Inde du Sud sur mesure" },
+    ],
+  },
+  {
     slug: "khajuraho-temples-visite",
     title: "Khajuraho : comment visiter les temples, au-delà des sculptures célèbres",
     excerpt:
