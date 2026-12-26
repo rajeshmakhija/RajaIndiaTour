@@ -15,6 +15,61 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "holi-2027-inde",
+    title: "Holi 2027 en Inde : dates, où vivre la fête et conseils",
+    excerpt:
+      "Holi 2027 tombe le lundi 22 mars. Mathura, Vrindavan, Jaipur, Udaipur ou Delhi : où vivre la fête des couleurs, à quelles dates et comment en profiter sereinement.",
+    date: "25 décembre 2026",
+    category: "Culture",
+    readTime: "5 min",
+    image: "/images/destinations/places/holi-nandgaon.jpg",
+    content: [
+      "En 2027, Holi se fête le lundi 22 mars, après les feux de Holika Dahan allumés le dimanche 21 mars au soir. Autour de Mathura et de Vrindavan, les célébrations commencent près d'une semaine plus tôt, vers le 16 mars. Pour une première fois, Jaipur et Udaipur sont les villes les plus faciles ; Vrindavan est la plus intense.",
+      "Holi marque la fin de l'hiver et la victoire du bien sur le mal. La veille, on allume de grands feux dans les quartiers, en souvenir de la légende de Prahlad, sauvé des flammes où périt la démone Holika. Le lendemain matin, tout le monde se lance des poudres colorées, le gulal, et de l'eau, en se souhaitant « Happy Holi ». L'après-midi, on se lave, on se rend visite et on partage des gujiya, de petits chaussons sucrés.",
+      "Mathura, Vrindavan et les villages voisins, au sud de Delhi, sont le cœur de la fête, car la tradition y situe l'enfance de Krishna. À Barsana puis à Nandgaon, les femmes poursuivent les hommes avec de longs bâtons pendant la Lathmar Holi. À Vrindavan, on lance des pétales de fleurs dans les temples. L'ambiance est extraordinaire, mais la foule est très dense dans les ruelles : on y va avec un guide, tôt le matin, et sans jeunes enfants.",
+      "Jaipur convient bien à une première Holi. L'office du tourisme du Rajasthan y organise habituellement une fête destinée aux visiteurs, avec musique et danses, et beaucoup d'hôtels préparent la leur dans leurs jardins. Vous profitez des couleurs dans un lieu fermé, puis vous rentrez vous reposer quand vous le souhaitez.",
+      "À Udaipur, le moment fort a lieu la veille. La famille royale du Mewar allume le feu de Holika Dahan au City Palace, lors d'une cérémonie en costume. L'accès se fait avec une invitation ou un billet : renseignez-vous auprès du City Palace avant de fixer vos dates. Le lendemain, la fête se poursuit dans la vieille ville, autour du temple de Jagdish.",
+      "À Delhi, Holi se vit surtout en privé, dans les maisons, les résidences et les clubs. C'est l'occasion de fêter les couleurs avec une famille indienne, un souvenir souvent plus fort qu'une grande fête payante. À Varanasi, les ruelles s'animent dès le matin, avec beaucoup de monde près des ghats. Dans le sud du pays, Holi est bien plus discrète.",
+      "Portez de vieux vêtements blancs ou clairs, à manches longues, que vous ne remettrez pas : les couleurs ne partent pas toujours au lavage. Avant de sortir, appliquez de l'huile de coco sur la peau et les cheveux. Prévoyez des lunettes de soleil, laissez les lentilles de contact et les bijoux à l'hôtel, et glissez votre téléphone dans une pochette étanche. Choisissez des poudres naturelles à base de plantes, moins agressives.",
+      "Quelques précautions rendent la journée plus agréable. Restez en groupe et fêtez Holi le matin, car l'alcool circule davantage ensuite. Refusez les boissons dont vous ne connaissez pas le contenu : le bhang, une préparation à base de cannabis, est parfois mélangé au lait ou aux pâtisseries. Dans la foule, les voyageuses subissent parfois des gestes déplacés ; une fête d'hôtel ou chez une famille est alors plus sereine que la rue.",
+      "Ce jour-là, beaucoup de magasins et de monuments ferment ou ouvrent plus tard, et les chauffeurs fêtent aussi Holi. Évitez donc de prévoir une longue route ou un vol le 22 mars au matin. Certaines administrations affichent le jour férié le 23 mars plutôt que le 22 : vérifiez les horaires sur place. À Barsana et à Nandgaon, ce sont les temples qui fixent les dates : confirmez-les avant de réserver.",
+      "Pour construire votre voyage, comptez 12 à 15 jours. Vous pouvez arriver à Delhi vers le 10 mars, parcourir le Rajasthan et finir par Holi à Jaipur, puis le Taj Mahal. Autre idée : assister à la Lathmar Holi vers le 16 ou le 17 mars, à environ trois heures de Delhi, puis rejoindre Udaipur pour le feu du 21 mars. Fin mars, la chaleur dépasse souvent 30 °C au Rajasthan : gardez les visites pour le matin et la fin d'après-midi.",
+      "Les hôtels bien placés se remplissent tôt pour Holi, surtout à Vrindavan et à Udaipur. Raja, guide francophone agréé avec 25 ans d'expérience, peut organiser votre circuit autour de la fête, avec chauffeur privé et guide, et vous conseiller le lieu qui vous correspond. Dites-lui simplement vos dates et si vous voyagez en couple, en famille ou entre amis : le devis est gratuit.",
+      "Photo : Lathmar Holi à Nandgaon en 2022, par Sachinghai09, licence CC BY-SA 4.0, via Wikimedia Commons (image recadrée).",
+    ],
+    tables: [
+      {
+        caption: "Calendrier de Holi 2027",
+        headers: ["Date", "Fête", "Où"],
+        rows: [
+          ["Vers le 16 mars", "Lathmar Holi, la fête des bâtons", "Barsana"],
+          ["Vers le 17 mars", "Lathmar Holi", "Nandgaon"],
+          ["Du 16 au 30 mars", "Festival Rangotsav : fêtes dans les temples, Holi des fleurs", "Vrindavan et Mathura"],
+          ["Dimanche 21 mars (soir)", "Holika Dahan, les grands feux", "Toute l'Inde du Nord, cérémonie royale à Udaipur"],
+          ["Lundi 22 mars", "Holi, la fête des couleurs", "Toute l'Inde du Nord"],
+          ["Mardi 23 mars", "Huranga, dernière grande fête", "Baldeo, près de Mathura"],
+        ],
+      },
+      {
+        caption: "Où fêter Holi selon votre voyage",
+        headers: ["Lieu", "Ambiance", "Pour qui"],
+        rows: [
+          ["Vrindavan et Mathura", "Très intense, foule dense", "Voyageurs aguerris, photographes"],
+          ["Jaipur", "Festive et bien encadrée", "Première fois, familles"],
+          ["Udaipur", "Cérémonie royale au bord du lac", "Couples, amateurs de traditions"],
+          ["Delhi", "Fêtes privées, en famille", "Arrivée ou départ de voyage"],
+          ["Varanasi", "Vivante le matin, ruelles bondées", "Voyageurs déjà venus en Inde"],
+        ],
+      },
+    ],
+    links: [
+      { href: "/circuits/rajasthan-classique-12-jours", label: "Rajasthan classique — 12 jours" },
+      { href: "/blog/que-voir-a-jaipur", label: "Que voir à Jaipur" },
+      { href: "/blog/que-voir-a-udaipur", label: "Que voir à Udaipur" },
+      { href: "/guides/calendrier-voyage-inde", label: "Quand partir en Inde, mois par mois" },
+    ],
+  },
+  {
     slug: "que-faire-a-goa",
     title: "Que faire à Goa : plages, Old Goa et villages portugais",
     excerpt:
