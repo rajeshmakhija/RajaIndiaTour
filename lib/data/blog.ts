@@ -6,6 +6,7 @@ export interface BlogPost {
   category: string;
   readTime: string;
   image: string;
+  /** Paragraphs; a line starting with "## " is shown as a section heading. */
   content: string[];
   /** Optional data tables shown after the text (e.g. month-by-month seasons). */
   tables?: { caption: string; headers: string[]; rows: string[][] }[];
@@ -14,6 +15,73 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "agence-voyage-locale-francophone-inde",
+    title: "Agence de voyage locale francophone en Inde : bien choisir",
+    excerpt:
+      "Agence locale, plateforme ou tour-opérateur ? Guide francophone, chauffeur privé, prix, devis, avis : comment choisir votre agence de voyage en Inde.",
+    date: "29 décembre 2026",
+    category: "Conseils voyage",
+    readTime: "6 min",
+    image: "/images/destinations/places/taj-gate.jpg",
+    content: [
+      "Une bonne agence de voyage locale francophone en Inde se reconnaît à quatre choses : une personne qui vous répond en français, un itinéraire construit pour vous, un devis détaillé poste par poste et des avis que vous pouvez vérifier vous-même. Si l'un de ces points manque, posez des questions avant de réserver.",
+      "Nous sommes nous-mêmes une agence locale à New Delhi. Ce guide explique donc notre métier de l'intérieur, y compris les cas où une autre formule vous conviendra mieux.",
+      "## Agence locale, plateforme ou tour-opérateur : quelle différence ?",
+      "Une agence locale est installée en Inde et organise le voyage elle-même : hôtels, voiture avec chauffeur, guides et billets. Une plateforme vous met en relation avec une agence locale. Un tour-opérateur français vend le voyage depuis la France et confie en général l'organisation sur place à un partenaire indien.",
+      "En réservant en direct, vous parlez à la personne qui prépare votre circuit et qui réglera un problème sur place. Moins d'intermédiaires, c'est aussi moins de commissions dans le prix. En revanche, si vous tenez à signer avec une agence en France ou à voyager en groupe avec un accompagnateur, un tour-opérateur peut mieux vous convenir.",
+      "## Voyage organisé en groupe ou circuit privé sur mesure ?",
+      "Un voyage organisé en groupe suit des dates et un programme fixes. Un circuit privé en Inde se fait seulement avec vos proches : vous choisissez la date de départ, le rythme, les hôtels et les étapes. Le groupe convient aux voyageurs seuls qui cherchent de la compagnie ; le voyage sur mesure convient mieux aux couples, aux familles et aux amis.",
+      "La voiture se paie par véhicule et non par personne. Le circuit privé devient donc plus intéressant à trois ou quatre, car vous partagez le coût de la voiture et du chauffeur.",
+      "## Guide francophone et chauffeur privé : qui fait quoi ?",
+      "Le chauffeur privé vous accompagne pendant tout le circuit et conduit entre les étapes ; il parle le plus souvent anglais. Le guide francophone vous retrouve dans les grandes villes pour les visites : le Taj Mahal, le fort d'Amber à Jaipur, Jodhpur ou Varanasi. Demandez à l'agence dans quelles villes le guide parle français, car ils sont moins nombreux dans le Sud et les petites villes.",
+      "Un guide agréé par le ministère du Tourisme indien possède une carte officielle. Vous pouvez demander à la voir. Méfiez-vous des guides qui vous abordent devant les monuments et vous emmènent surtout dans des boutiques.",
+      "## Quel est le prix d'un voyage en Inde avec une agence locale ?",
+      "Le prix d'un circuit en Inde dépend de la durée, de la saison, de la catégorie d'hôtels et du nombre de voyageurs. Un même itinéraire peut doubler de prix entre des hôtels simples et des palais. Un tarif annoncé sans connaître vos dates ni vos hôtels ne veut donc pas dire grand-chose : comparez des devis détaillés, pas des prix d'appel.",
+      "Un devis sérieux indique le nom ou la catégorie des hôtels, les repas compris, le type de voiture, les villes avec guide francophone, les entrées des monuments, les vols intérieurs et ce qui reste à votre charge. Le vol depuis la France, le visa et l'assurance sont généralement à prévoir en plus.",
+      "## Combien de jours et quel circuit choisir ?",
+      "Pour un premier voyage, comptez 5 jours pour le Triangle d'Or (Delhi, Agra, Jaipur), environ 12 jours pour le Rajasthan et 14 à 16 jours pour l'Inde du Nord avec Varanasi ou pour l'Inde du Sud avec le Kerala. Une bonne agence vous dira si votre programme est trop chargé : en Inde, 250 km représentent souvent cinq à six heures de route.",
+      "## Comment vérifier les avis sur une agence en Inde ?",
+      "Cherchez des avis en dehors du site de l'agence : forum du Routard, Google ou réseaux sociaux. Les plus utiles racontent un itinéraire précis, des dates et la façon dont un imprévu a été réglé. Vous pouvez aussi demander un appel avant de réserver : dix minutes au téléphone suffisent pour juger le niveau de français et l'écoute.",
+      "## Quand réserver un voyage en Inde en 2027 ?",
+      "Pour un départ entre octobre et mars, la haute saison, réservez deux à quatre mois à l'avance afin d'avoir le choix des hôtels et des guides francophones. Pour un départ dès février ou mars 2027, écrivez maintenant. Pour Noël 2027 ou la foire de Pushkar, commencez avant l'été. Le Ladakh se visite de juin à septembre.",
+      "## Demander un devis à Raja India Tour",
+      "Raja est guide francophone agréé, avec 25 ans d'expérience, et organise lui-même des voyages sur mesure en Inde : Rajasthan, Triangle d'Or, Inde du Nord, Kerala et Inde du Sud, Ladakh. Des voyageurs racontent leur séjour avec lui sur le forum du Routard, dans une discussion que vous pouvez lire librement.",
+      "Pour recevoir un itinéraire et un prix, envoyez quatre informations : vos dates, le nombre de voyageurs, les lieux qui vous attirent et votre niveau de confort. Le devis est gratuit et sans engagement, et vous pouvez l'ajuster autant que nécessaire avant de décider.",
+    ],
+    tables: [
+      {
+        caption: "Quelle formule choisir ?",
+        headers: ["Critère", "Agence locale", "Plateforme", "Tour-opérateur"],
+        rows: [
+          ["Votre interlocuteur", "L'organisateur, en Inde", "La plateforme et une agence locale", "Un conseiller en France"],
+          ["Programme", "Sur mesure", "Sur mesure", "Souvent fixe, parfois sur mesure"],
+          ["Dates", "Libres", "Libres", "Souvent fixes en groupe"],
+          ["Intermédiaires", "Aucun", "Un", "Un ou plusieurs"],
+          ["Pour qui", "Couples, familles, amis", "Ceux qui veulent comparer", "Voyageurs en groupe"],
+        ],
+      },
+      {
+        caption: "Les questions à poser avant de réserver",
+        headers: ["Question", "Bonne réponse"],
+        rows: [
+          ["Qui sera joignable pendant le voyage ?", "Une personne nommée, en français, avec un numéro WhatsApp"],
+          ["Dans quelles villes le guide parle-t-il français ?", "Une liste précise, ville par ville"],
+          ["Quels hôtels sont prévus ?", "Des noms, ou des exemples de même catégorie"],
+          ["Qu'est-ce qui n'est pas compris ?", "Une liste écrite dans le devis"],
+          ["Puis-je modifier le programme ?", "Oui avant le départ, et selon les réservations sur place"],
+        ],
+      },
+    ],
+    links: [
+      { href: "/creer-mon-itineraire", label: "Créer mon itinéraire et recevoir un devis" },
+      { href: "/voyages/voyage-sur-mesure-inde", label: "Voyage sur mesure en Inde" },
+      { href: "/voyages/circuit-prive-inde-avec-chauffeur", label: "Circuit privé en Inde avec chauffeur" },
+      { href: "/circuits/rajasthan-classique-12-jours", label: "Rajasthan classique — 12 jours" },
+      { href: "/blog/budget-voyage-inde", label: "Quel budget pour un voyage en Inde ?" },
+      { href: "https://www.routard.com/forums/t/agence-raja-india-tour-en-inde/195424", label: "Lire les avis sur le forum du Routard" },
+    ],
+  },
   {
     slug: "holi-2027-inde",
     title: "Holi 2027 en Inde : dates, où vivre la fête et conseils",
@@ -779,6 +847,7 @@ export const blogPosts: BlogPost[] = [
     ],
     links: [
       { href: "/creer-mon-itineraire", label: "Demander un devis détaillé" },
+      { href: "/blog/agence-voyage-locale-francophone-inde", label: "Bien choisir son agence locale en Inde" },
       { href: "/blog/circuit-rajasthan", label: "Itinéraire au Rajasthan : 8, 12 ou 16 jours" },
       { href: "/blog/visa-inde-voyageurs-francais", label: "Visa Inde : mode d'emploi" },
       { href: "/blog/quand-partir-en-inde", label: "Quand partir en Inde ?" },
@@ -834,6 +903,7 @@ export const blogPosts: BlogPost[] = [
       { href: "/circuits/rajasthan-classique-12-jours", label: "Rajasthan classique — 12 jours" },
       { href: "/destinations/rajasthan", label: "Circuit Rajasthan sur mesure" },
       { href: "/voyages/circuit-prive-inde-avec-chauffeur", label: "Circuit privé avec chauffeur" },
+      { href: "/blog/agence-voyage-locale-francophone-inde", label: "Bien choisir son agence locale en Inde" },
     ],
   },
   {

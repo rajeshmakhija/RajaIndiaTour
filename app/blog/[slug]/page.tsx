@@ -29,6 +29,9 @@ const MISSING_POST_REDIRECTS: Record<string, string> = {
   "comment-organiser-un-circuit-prive-au-rajasthan": "/destinations/rajasthan",
 };
 
+/** French punctuation must not wrap alone onto the next line. */
+const nbsp = (text: string) => text.replace(/ ([:;?!»])/g, "\u00a0$1");
+
 export const revalidate = 86400;
 
 export async function generateStaticParams() {
@@ -113,14 +116,20 @@ export default async function BlogPostPage({ params }: Props) {
         </div>
 
         <div className="mt-8 space-y-5 text-base leading-relaxed text-muted md:text-lg">
-          {post.content.map((paragraph) => (
-            <p key={paragraph.slice(0, 40)}>{paragraph}</p>
-          ))}
+          {post.content.map((paragraph) =>
+            paragraph.startsWith("## ") ? (
+              <h2 key={paragraph} className="pt-5 font-display text-2xl font-bold leading-snug text-ink">
+                {nbsp(paragraph.slice(3))}
+              </h2>
+            ) : (
+              <p key={paragraph.slice(0, 40)}>{nbsp(paragraph)}</p>
+            )
+          )}
         </div>
 
         {post.tables?.map((table) => (
           <div key={table.caption} className="mt-10 overflow-x-auto rounded-xl border border-cream-dark">
-            <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+            <table className={`w-full border-collapse text-left text-sm ${table.headers.length > 2 ? "min-w-[560px]" : ""}`}>
               <caption className="bg-brand-blue px-4 py-3 text-left font-display text-lg font-bold text-white">
                 {table.caption}
               </caption>
@@ -136,9 +145,9 @@ export default async function BlogPostPage({ params }: Props) {
                   <tr key={row[0]} className="border-t border-cream-dark align-top">
                     {row.map((cell, i) =>
                       i === 0 ? (
-                        <th key={i} scope="row" className="px-4 py-3 font-semibold text-ink">{cell}</th>
+                        <th key={i} scope="row" className="px-4 py-3 font-semibold text-ink">{nbsp(cell)}</th>
                       ) : (
-                        <td key={i} className="px-4 py-3 text-muted">{cell}</td>
+                        <td key={i} className="px-4 py-3 text-muted">{nbsp(cell)}</td>
                       )
                     )}
                   </tr>
@@ -170,9 +179,19 @@ export default async function BlogPostPage({ params }: Props) {
           <p className="mt-2 text-sm text-muted">
             Raja prépare votre circuit sur mesure — devis gratuit sous 24h.
           </p>
-          <Button href="/contact" variant="primary" className="mt-4">
-            Demander un devis
-          </Button>
+          <div className="mt-4 flex flex-wrap justify-center gap-3">
+            <Button href="/contact" variant="primary">
+              Demander un devis
+            </Button>
+            <Button
+              href={`https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(
+                `Bonjour Raja, j'ai lu votre article « ${post.title} » et j'aimerais recevoir un devis pour un voyage en Inde.`
+              )}`}
+              variant="outline"
+            >
+              Écrire sur WhatsApp
+            </Button>
+          </div>
         </div>
       </div>
 
